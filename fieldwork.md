@@ -42,10 +42,10 @@ I also realised that building a traditional inventory application with multiple 
 This made me think about a simpler way of recording transactions, such as voice-based input, where he could speak the details instead of writing or filling out forms.
 
 ## 4. Photos
-
+Taken on: 30 December 2026, 8:41 PM
 <img width="2592" height="4608" alt="IMG_20261230_204122" src="https://github.com/user-attachments/assets/30bf9306-be7e-40b3-80d6-70c630c5bc46" />
-<img width="2592" height="4608" alt="IMG_20261230_204122" src="https://github.com/user-attachments/assets/b78fa5ad-0b19-4cd8-85c1-1f8de65e1883" />
-
+Taken on: [8:42]
+<img width="4220" height="952" alt="IMG_20261231_142058" src="https://github.com/user-attachments/assets/026aa6be-5543-483e-a435-267ed715926f" />
 
 ## 5. Data Collection
 
