@@ -1,4 +1,4 @@
-app DEMO vedio link:https://drive.google.com/file/d/1L1sf9IHw6nB-j4NcHJ3MlUGdkF7qQYMK/view?usp=sharing
+App DEMO vedio link:https://drive.google.com/file/d/1L1sf9IHw6nB-j4NcHJ3MlUGdkF7qQYMK/view?usp=sharing
 KhataVoice — Hardware Shop Inventory Management
 Project Overview
 KhataVoice is a full-stack JavaScript inventory management web application built for a local hardware shopkeeper. Instead of maintaining paper diaries or filling out multi-field forms for every sale and restock, the shopkeeper can speak naturally in Hinglish (mixed Hindi and English), Hindi, or English, review the interpreted transaction card, and confirm it in one tap to update live inventory.
