@@ -2,11 +2,11 @@
 
 ## 1. Visit Details
 
-- Location: [Adnan quereshi]
+- Location: [delhi,mandwali]
 - Date: [30-12-26]
 - Time: [8:40AM]
 - Duration:Approximately 20 minutes
-- Person I spoke with: [Name, if provided]
+- Person I spoke with: [Adnan quereshi]
   Role: Hardware shop shopkeeper
 
 ## 2. What I Observed
