@@ -1,0 +1,13 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+.aistudio/
+backend/data/*.tmp
+public/assets/aistudio/
+# Uncomment below if you do not want to commit local fallback shop data:
+# backend/data/store.json

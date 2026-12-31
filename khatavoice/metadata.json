@@ -1,0 +1,6 @@
+{
+  "name": "KhataVoice",
+  "description": "Voice-first hardware shop inventory tracker built on real CSV stock data with restock alerts, category insights, and transaction history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
